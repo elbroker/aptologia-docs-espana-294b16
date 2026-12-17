@@ -1,4 +1,4 @@
-# Estudios de vivienda: España — Aptología (617 estudios)
+# Estudios de vivienda: España — Aptología (618 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -512,6 +512,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Málaga (España) vs Tandil (Argentina): Málaga (España) es 3,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-malaga-es-vs-tandil-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-malaga-es-vs-tandil-ar>
 - [Venta en Ourense (España) vs Pelotas (Brasil): Ourense (España) es 3,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-ourense-es-vs-pelotas-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-ourense-es-vs-pelotas-br>
 - [Venta en Ourense (España) vs Rouen (Francia): Ourense (España) es 1,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-ourense-es-vs-rouen-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-ourense-es-vs-rouen-fr>
+- [Venta en Ourense (España) vs Saint-Jean-de-Monts (Francia): Ourense (España) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-ourense-es-vs-saint-jean-de-monts-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-ourense-es-vs-saint-jean-de-monts-fr>
 - [Venta en Ourense (España) vs San Vicente (Argentina): Ourense (España) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-ourense-es-vs-san-vicente-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-ourense-es-vs-san-vicente-ar>
 - [Venta en Ourense (España) vs Santa Cruz de la Sierra (Bolivia): Ourense (España) es 2,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-ourense-es-vs-santa-cruz-de-la-sierra-bo.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-ourense-es-vs-santa-cruz-de-la-sierra-bo>
 - [Venta en Ourense (España) vs Vieira do Minho (Portugal): Vieira do Minho (Portugal) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-ourense-es-vs-vieira-do-minho-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-ourense-es-vs-vieira-do-minho-pt>
