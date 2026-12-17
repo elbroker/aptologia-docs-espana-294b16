@@ -1,4 +1,4 @@
-# Estudios de vivienda: España — Aptología (1294 estudios)
+# Estudios de vivienda: España — Aptología (1295 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -69,6 +69,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Albacete (España) vs Caen (Francia): Albacete (España) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-albacete-es-vs-caen-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-albacete-es-vs-caen-fr>
 - [Venta en Albacete (España) vs Callao (Perú): Albacete (España) es 2,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-albacete-es-vs-callao-pe.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-albacete-es-vs-callao-pe>
 - [Venta en Albacete (España) vs Cotia (Brasil): Albacete (España) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-albacete-es-vs-cotia-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-albacete-es-vs-cotia-br>
+- [Venta en Albacete (España) vs Cáceres (España): Albacete (España) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-albacete-vs-caceres.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-albacete-vs-caceres>
 - [Venta en Albacete (España) vs Esteban Echeverría (Argentina): Albacete (España) es 1,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-albacete-es-vs-esteban-echeverria-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-albacete-es-vs-esteban-echeverria-ar>
 - [Venta en Albacete (España) vs Esteio (Brasil): Albacete (España) es 4,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-albacete-es-vs-esteio-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-albacete-es-vs-esteio-br>
 - [Venta en Albacete (España) vs Florianópolis (Brasil): Albacete (España) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-albacete-es-vs-florianopolis-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-albacete-es-vs-florianopolis-br>
