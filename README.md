@@ -1,4 +1,4 @@
-# Estudios de vivienda: España — Aptología (1293 estudios)
+# Estudios de vivienda: España — Aptología (1294 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -853,6 +853,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en León (España) vs Ourense (España): León (España) es 1,1 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-espana-294b16.readthedocs.io/es/latest/comparar-venta-leon-vs-ourense) — estudio: <https://www.aptologia.com/estudios/comparar-venta-leon-vs-ourense>
 - [Venta en León (España) vs Passo Fundo (Brasil): León (España) es 3,0 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-espana-294b16.readthedocs.io/es/latest/comparar-venta-leon-es-vs-passo-fundo-br) — estudio: <https://www.aptologia.com/estudios/comparar-venta-leon-es-vs-passo-fundo-br>
 - [Venta en León (España) vs Porto (Portugal): Porto (Portugal) es 1,8 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-espana-294b16.readthedocs.io/es/latest/comparar-venta-leon-es-vs-porto-pt) — estudio: <https://www.aptologia.com/estudios/comparar-venta-leon-es-vs-porto-pt>
+- [Venta en León (España) vs Presidente Perón (Argentina): León (España) es 1,2 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-espana-294b16.readthedocs.io/es/latest/comparar-venta-leon-es-vs-presidente-peron-ar) — estudio: <https://www.aptologia.com/estudios/comparar-venta-leon-es-vs-presidente-peron-ar>
 - [Venta en León (España) vs Puchuncaví (Chile): Puchuncaví (Chile) es 1,7 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-espana-294b16.readthedocs.io/es/latest/comparar-venta-leon-es-vs-puchuncavi-cl) — estudio: <https://www.aptologia.com/estudios/comparar-venta-leon-es-vs-puchuncavi-cl>
 - [Venta en León (España) vs Puerto Montt (Chile): León (España) es 1,7 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-espana-294b16.readthedocs.io/es/latest/comparar-venta-leon-es-vs-puerto-montt-cl) — estudio: <https://www.aptologia.com/estudios/comparar-venta-leon-es-vs-puerto-montt-cl>
 - [Venta en León (España) vs Regina (Canadá): León (España) es 1,3 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-espana-294b16.readthedocs.io/es/latest/comparar-venta-leon-es-vs-regina-ca) — estudio: <https://www.aptologia.com/estudios/comparar-venta-leon-es-vs-regina-ca>
